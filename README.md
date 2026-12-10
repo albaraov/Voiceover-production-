@@ -50,8 +50,8 @@ ffmpeg -i input.mp4 -map 0:v -map 0:a -c:v copy \
 
 | Stage | Tool |
 | --- | --- |
-| Visuals | [AI video tool] |
-| Voiceover | [ElevenLabs](https://elevenlabs.io) ([voice name or type]) |
+| Visuals | [Runway ML] |
+| Voiceover | [ElevenLabs](https://elevenlabs.io) |
 | Audio analysis and processing | FFmpeg |
 
 ## Files
@@ -63,7 +63,3 @@ preview.gif                 silent preview for this page
 before.mp3                  original audio
 after.mp3                   processed audio
 ```
-
-## Contact
-
-[Your name] · [email] · [LinkedIn]
