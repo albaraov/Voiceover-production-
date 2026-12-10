@@ -1,12 +1,10 @@
-# Voiceover-production-
-An AI-generated video with a voiceover created in ElevenLabs.
 # Beyond the Reflection
 
 A short AI-generated film with an ElevenLabs voiceover. This repo has the final video and the notes from fixing its audio: what was wrong with the first mix, what I changed, and how it sounds before and after.
 
-[![Beyond the Reflection preview](media/preview.gif)](media/beyond-the-reflection.mp4)
+[![Beyond the Reflection preview](preview.gif)](beyond-the-reflection.mp4)
 
-▶ **[Watch the full video with sound](media/beyond-the-reflection.mp4)** (the preview above is silent)
+▶ **[Watch the full video with sound](beyond-the-reflection.mp4)** (the preview above is silent)
 
 ---
 
@@ -16,8 +14,8 @@ Same piece, same length. Use headphones, then try it on a phone speaker.
 
 | | Listen | Loudness | True peak |
 | --- | --- | --- | --- |
-| **Before** | [before.mp3](audio/before.mp3) | -17.8 LUFS | -1.1 dBTP |
-| **After** | [after.mp3](audio/after.mp3) | -14.1 LUFS | -1.4 dBTP |
+| **Before** | [before.mp3](before.mp3) | -17.8 LUFS | -1.1 dBTP |
+| **After** | [after.mp3](after.mp3) | -14.1 LUFS | -1.4 dBTP |
 
 The first version had no clipping and no background noise, but it played about 4 dB quieter than most things on YouTube, and a lot of low-end energy was eating headroom without being audible on small speakers. The fix was small and the difference is easy to hear.
 
@@ -60,10 +58,10 @@ ffmpeg -i input.mp4 -map 0:v -map 0:a -c:v copy \
 
 ```
 README.md
-media/beyond-the-reflection.mp4   final video with the new audio
-media/preview.gif                 silent preview for this page
-audio/before.mp3                  original audio
-audio/after.mp3                   processed audio
+beyond-the-reflection.mp4   final video with the new audio
+preview.gif                 silent preview for this page
+before.mp3                  original audio
+after.mp3                   processed audio
 ```
 
 ## Contact
